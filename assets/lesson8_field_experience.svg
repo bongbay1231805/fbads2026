@@ -1,0 +1,25 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Kinh nghiệm tối ưu thực chiến</title>
+  <desc id="desc">Minh họa các kinh nghiệm thực chiến khi tối ưu quảng cáo Facebook Ads.</desc>
+  <defs>
+    <linearGradient id="bg8h" x1="70" y1="60" x2="890" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFEFF"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8h)"/>
+  <text x="480" y="96" fill="#16293E" font-size="40" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Kinh nghiệm thực chiến khi tối ưu ads</text>
+  <text x="480" y="136" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Những điều nhỏ nhưng giúp tài khoản chạy bền và ít bị đốt tiền</text>
+  <rect x="120" y="190" width="720" height="340" rx="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <circle cx="190" cy="258" r="16" fill="#0F766E"/>
+  <circle cx="190" cy="338" r="16" fill="#F07F2F"/>
+  <circle cx="190" cy="418" r="16" fill="#2563EB"/>
+  <text x="230" y="266" fill="#1F2A37" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">Không sửa quá nhiều thứ trong cùng 1 ngày</text>
+  <text x="230" y="298" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif">Nếu đổi target, đổi ảnh và đổi ngân sách cùng lúc thì bạn sẽ không biết yếu tố nào gây lệch số.</text>
+  <text x="230" y="346" fill="#1F2A37" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">Luôn đọc comment, inbox và feedback trước khi sửa ads</text>
+  <text x="230" y="378" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif">Nhiều khi vấn đề không nằm ở target mà nằm ở giá, niềm tin hoặc cách tư vấn.</text>
+  <text x="230" y="426" fill="#1F2A37" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">Ưu tiên giữ bài thắng và tạo biến thể từ bài thắng đó</text>
+  <text x="230" y="458" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif">Đừng vội tắt bài ngon chỉ vì muốn thử cái mới, hãy nhân bản có kiểm soát.</text>
+  <rect x="245" y="558" width="470" height="44" rx="16" fill="#0F766E"/>
+  <text x="480" y="586" fill="#FFFFFF" font-size="21" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Kinh nghiệm tốt nhất luôn bắt đầu từ dữ liệu thật</text>
+</svg>

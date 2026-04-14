@@ -1,0 +1,30 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Khi nào nên nhân nhóm test</title>
+  <desc id="desc">Minh họa các điều kiện phù hợp để nhân nhóm quảng cáo test trong Facebook Ads.</desc>
+  <defs>
+    <linearGradient id="bg8i" x1="70" y1="60" x2="890" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEFDF9"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8i)"/>
+  <text x="480" y="94" fill="#16293E" font-size="40" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Khi nào nên nhân nhóm test</text>
+  <text x="480" y="134" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Chỉ nhân khi nhóm gốc đã cho tín hiệu đẹp và đủ dữ liệu để tin</text>
+  <rect x="120" y="190" width="220" height="280" rx="24" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="370" y="190" width="220" height="280" rx="24" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="620" y="190" width="220" height="280" rx="24" fill="#FFFFFF" stroke="#F07F2F" stroke-width="3"/>
+  <text x="230" y="250" fill="#0F766E" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CPR ổn</text>
+  <text x="230" y="290" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Giữ tốt 2-3 ngày</text>
+  <text x="230" y="320" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">không nhảy số mạnh</text>
+  <text x="480" y="250" fill="#2563EB" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CTR đạt</text>
+  <text x="480" y="290" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Creative đang hợp tệp</text>
+  <text x="480" y="320" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">nên đáng để mở rộng</text>
+  <text x="730" y="250" fill="#B45309" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tệp chưa mỏi</text>
+  <text x="730" y="290" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Frequency còn thấp</text>
+  <text x="730" y="320" fill="#475569" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">và comment vẫn tích cực</text>
+  <path d="M250 410 H710" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M470 498 L470 566" stroke="#1F2A37" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 566 L430 530 M470 566 L510 530" stroke="#1F2A37" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="275" y="530" width="410" height="46" rx="16" fill="#1F2A37"/>
+  <text x="480" y="560" fill="#FFFFFF" font-size="21" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Nhân nhóm là để mở rộng, không phải để cứu nhóm yếu</text>
+</svg>

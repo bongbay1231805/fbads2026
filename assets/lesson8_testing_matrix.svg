@@ -1,0 +1,38 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ma trận test Facebook Ads</title>
+  <desc id="desc">Minh họa ma trận test gồm creative, hook, tệp và offer để tối ưu quảng cáo có hệ thống.</desc>
+  <defs>
+    <linearGradient id="bg8f" x1="70" y1="60" x2="890" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#EEFDF9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8f)"/>
+  <text x="480" y="92" fill="#16293E" font-size="40" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Ma trận test để tối ưu có hệ thống</text>
+  <text x="480" y="132" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Mỗi vòng chỉ đổi 1 biến chính để biết cái gì thực sự tạo ra kết quả</text>
+  <rect x="130" y="190" width="700" height="320" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <line x1="300" y1="190" x2="300" y2="510" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="480" y1="190" x2="480" y2="510" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="660" y1="190" x2="660" y2="510" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="130" y1="270" x2="830" y2="270" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="130" y1="350" x2="830" y2="350" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="130" y1="430" x2="830" y2="430" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="215" y="240" fill="#0F766E" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Creative</text>
+  <text x="390" y="240" fill="#F07F2F" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Hook</text>
+  <text x="570" y="240" fill="#2563EB" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tệp</text>
+  <text x="745" y="240" fill="#7C3AED" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Offer</text>
+  <text x="215" y="320" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Ảnh người thật</text>
+  <text x="390" y="320" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Lỗi đau chính</text>
+  <text x="570" y="320" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Broad</text>
+  <text x="745" y="320" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Combo quà tặng</text>
+  <text x="215" y="400" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Video demo</text>
+  <text x="390" y="400" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Cam kết rõ ràng</text>
+  <text x="570" y="400" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Lookalike</text>
+  <text x="745" y="400" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Giảm giá có hạn</text>
+  <text x="215" y="480" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Ảnh before/after</text>
+  <text x="390" y="480" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Case thực tế</text>
+  <text x="570" y="480" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Retarget</text>
+  <text x="745" y="480" fill="#334155" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Free ship</text>
+  <rect x="230" y="544" width="500" height="48" rx="16" fill="#0F766E"/>
+  <text x="480" y="575" fill="#FFFFFF" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Test có thứ tự sẽ tiết kiệm tiền hơn test cảm tính</text>
+</svg>

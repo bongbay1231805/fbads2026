@@ -1,0 +1,25 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Three Core Metrics</title>
+  <desc id="desc">Ba chỉ số CPM, CTR và CPR để đọc vị hiệu quả quảng cáo.</desc>
+  <defs>
+    <linearGradient id="bg8a" x1="60" y1="60" x2="900" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FBF8"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8a)"/>
+  <rect x="90" y="140" width="240" height="360" rx="24" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="360" y="110" width="240" height="390" rx="24" fill="#FFFFFF" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="630" y="170" width="240" height="330" rx="24" fill="#FFFFFF" stroke="#F07F2F" stroke-width="3"/>
+  <text x="210" y="210" fill="#0B5F58" font-size="44" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CPM</text>
+  <text x="210" y="260" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Giá hiển thị</text>
+  <text x="210" y="292" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Thị trường đắt/rẻ</text>
+  <text x="480" y="190" fill="#1F2A37" font-size="44" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CTR</text>
+  <text x="480" y="240" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Tỷ lệ nhấp</text>
+  <text x="480" y="272" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Độ hấp dẫn content</text>
+  <text x="750" y="235" fill="#B45309" font-size="44" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CPR</text>
+  <text x="750" y="285" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Giá mỗi kết quả</text>
+  <text x="750" y="317" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Quan trọng nhất</text>
+  <rect x="240" y="540" width="480" height="56" rx="16" fill="#0F766E"/>
+  <text x="480" y="576" fill="#FFFFFF" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Đọc đúng số liệu trước khi tối ưu</text>
+</svg>

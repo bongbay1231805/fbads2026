@@ -1,0 +1,25 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Target AI</title>
+  <desc id="desc">Minh họa Target cơ bản, Broad và Custom Audience.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="60" y1="80" x2="900" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2FBF8"/>
+      <stop offset="1" stop-color="#FFF6EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg2)"/>
+  <circle cx="250" cy="320" r="140" fill="#FFFFFF" stroke="#1F2A37" stroke-width="3"/>
+  <circle cx="480" cy="320" r="170" fill="#FFFFFF" stroke="#0F766E" stroke-width="4"/>
+  <circle cx="710" cy="320" r="140" fill="#FFFFFF" stroke="#F07F2F" stroke-width="3"/>
+  <text x="250" y="300" fill="#1F2A37" font-size="34" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Cơ bản</text>
+  <text x="250" y="340" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Tuổi • Giới tính</text>
+  <text x="250" y="370" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Vị trí địa lý</text>
+  <text x="480" y="300" fill="#0B5F58" font-size="36" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Broad</text>
+  <text x="480" y="340" fill="#334155" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">AI tự mở rộng tệp</text>
+  <text x="480" y="372" fill="#334155" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Khuyên dùng người mới</text>
+  <text x="710" y="300" fill="#B45309" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Custom</text>
+  <text x="710" y="340" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Remarketing</text>
+  <text x="710" y="370" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Tệp đã tương tác</text>
+  <rect x="292" y="110" width="376" height="58" rx="16" fill="#0F766E"/>
+  <text x="480" y="148" fill="#FFFFFF" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tư duy Target thời AI</text>
+</svg>

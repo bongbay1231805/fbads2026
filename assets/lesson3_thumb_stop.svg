@@ -1,0 +1,103 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="1080" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081225"/>
+      <stop offset="0.5" stop-color="#131E3A"/>
+      <stop offset="1" stop-color="#291341"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="335" y1="338" x2="860" y2="838" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFDFF"/>
+      <stop offset="1" stop-color="#D9E7FF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="281" y1="265" x2="896" y2="942" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1EF2D0"/>
+      <stop offset="0.5" stop-color="#5EB6FF"/>
+      <stop offset="1" stop-color="#FF5CA8"/>
+    </linearGradient>
+    <linearGradient id="stop" x1="444" y1="209" x2="805" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF7F97"/>
+      <stop offset="1" stop-color="#E1163C"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="829" y1="145" x2="937" y2="251" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF27A"/>
+      <stop offset="1" stop-color="#FFC400"/>
+    </linearGradient>
+    <filter id="softGlow" x="-120" y="-120" width="1440" height="1440" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="cardShadow" x="190" y="157" width="822" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="28"/>
+      <feGaussianBlur stdDeviation="28"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.027451 0 0 0 0 0.0784314 0 0 0 0 0.184314 0 0 0 0.28 0"/>
+    </filter>
+    <filter id="stopShadow" x="355" y="129" width="558" height="553" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="20"/>
+      <feGaussianBlur stdDeviation="24"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.568627 0 0 0 0 0.0627451 0 0 0 0 0.188235 0 0 0 0.38 0"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1200" rx="56" fill="url(#bg)"/>
+
+  <g filter="url(#softGlow)" opacity="0.85">
+    <circle cx="201" cy="263" r="76" fill="#00E0FF"/>
+    <circle cx="966" cy="231" r="94" fill="#FF4FA3"/>
+    <circle cx="947" cy="912" r="120" fill="#934BFF"/>
+    <circle cx="240" cy="965" r="94" fill="#00D7A9"/>
+  </g>
+
+  <path d="M87 819C307 651 510 606 719 650C883 684 1005 804 1110 1005" stroke="#12DBFF" stroke-width="15" stroke-linecap="round" opacity="0.4"/>
+  <path d="M123 883C325 718 535 674 721 716C864 748 980 844 1062 995" stroke="#FF4FA3" stroke-width="11" stroke-linecap="round" opacity="0.38"/>
+  <path d="M145 961C358 818 545 781 702 816C816 840 919 909 1001 1038" stroke="#FFD646" stroke-width="10" stroke-linecap="round" opacity="0.36"/>
+
+  <g filter="url(#cardShadow)">
+    <rect x="284" y="267" width="620" height="714" rx="46" transform="rotate(-10 284 267)" fill="#0C1529"/>
+    <rect x="303" y="286" width="582" height="676" rx="34" transform="rotate(-10 303 286)" fill="url(#card)"/>
+    <rect x="326" y="309" width="536" height="630" rx="28" transform="rotate(-10 326 309)" fill="#F7FBFF"/>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="405" y="469" width="322" height="34" rx="17" transform="rotate(-10 405 469)" fill="#DDE9F8"/>
+    <rect x="405" y="537" width="248" height="24" rx="12" transform="rotate(-10 405 537)" fill="#E7EFFB"/>
+    <rect x="405" y="590" width="278" height="24" rx="12" transform="rotate(-10 405 590)" fill="#E7EFFB"/>
+    <rect x="405" y="643" width="212" height="24" rx="12" transform="rotate(-10 405 643)" fill="#E7EFFB"/>
+    <circle cx="392" cy="440" r="18" fill="#16C7B7"/>
+    <circle cx="432" cy="433" r="18" fill="#F08B2E"/>
+    <circle cx="472" cy="426" r="18" fill="#F25292"/>
+  </g>
+
+  <g filter="url(#stopShadow)">
+    <path d="M527 189H714L821 296V483L714 590H527L420 483V296L527 189Z" fill="url(#stop)"/>
+    <path d="M545 227H696L782 313V465L696 551H545L459 465V313L545 227Z" stroke="#FFE6EA" stroke-width="17" opacity="0.95"/>
+    <path d="M564 253H677L747 323V455L677 525H564L494 455V323L564 253Z" stroke="#A60C29" stroke-width="12" opacity="0.42"/>
+  </g>
+
+  <path d="M628 305C616 305 607 314 607 326V422L593 392C587 380 573 374 561 378C548 383 541 397 545 411L592 553C597 569 612 580 628 580H718C734 580 748 571 754 556L799 450C805 437 802 421 790 414C777 406 762 411 754 424L726 468V326C726 314 717 305 705 305C692 305 683 314 683 326V426H670V286C670 273 661 264 648 264C636 264 628 273 628 286V426H618V326C618 314 610 305 598 305C585 305 576 314 576 326V427H607V326C607 314 616 305 628 305Z" fill="url(#glass)"/>
+  <path d="M648 264V426" stroke="#B5C7E6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M598 305V427" stroke="#B5C7E6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M705 305V426" stroke="#B5C7E6" stroke-width="8" stroke-linecap="round"/>
+
+  <path d="M851 134L893 184H851L826 251L782 195H822L851 134Z" fill="url(#bolt)"/>
+
+  <g opacity="0.92">
+    <path d="M284 192L362 145L406 222L327 267L284 192Z" stroke="#FF46C8" stroke-width="11"/>
+    <path d="M925 287L1007 323L972 405L889 370L925 287Z" stroke="#FF46C8" stroke-width="11"/>
+    <path d="M897 515L964 475L1006 544L939 585L897 515Z" stroke="#24E6FF" stroke-width="11"/>
+    <path d="M198 368L255 324L302 383L244 427L198 368Z" stroke="#24E6FF" stroke-width="11"/>
+    <path d="M259 672L324 646L351 710L286 738L259 672Z" stroke="#FFD646" stroke-width="11"/>
+  </g>
+
+  <g opacity="0.18">
+    <circle cx="1007" cy="165" r="3" fill="white"/>
+    <circle cx="1042" cy="196" r="3" fill="white"/>
+    <circle cx="1004" cy="228" r="3" fill="white"/>
+    <circle cx="175" cy="163" r="3" fill="white"/>
+    <circle cx="219" cy="198" r="3" fill="white"/>
+    <circle cx="158" cy="223" r="3" fill="white"/>
+    <circle cx="100" cy="1035" r="3" fill="white"/>
+    <circle cx="143" cy="1004" r="3" fill="white"/>
+    <circle cx="174" cy="1046" r="3" fill="white"/>
+  </g>
+
+  <text x="600" y="1018" text-anchor="middle" fill="#F7FBFF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="84" font-weight="800" letter-spacing="1.5">DỪNG LẠI TRONG 3 GIÂY</text>
+</svg>

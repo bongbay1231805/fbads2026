@@ -1,0 +1,27 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Budget Strategy</title>
+  <desc id="desc">Minh họa ngân sách trọn đời, ngân sách hàng ngày và quy tắc mồi.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="80" y1="60" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EC"/>
+      <stop offset="1" stop-color="#EEF8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg3)"/>
+  <rect x="90" y="130" width="250" height="360" rx="24" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="355" y="80" width="250" height="410" rx="24" fill="#FFFFFF" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="620" y="170" width="250" height="320" rx="24" fill="#FFFFFF" stroke="#F07F2F" stroke-width="3"/>
+  <text x="215" y="185" fill="#0B5F58" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Ngân sách</text>
+  <text x="215" y="220" fill="#0B5F58" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">hàng ngày</text>
+  <text x="215" y="275" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Chi đều mỗi ngày</text>
+  <text x="215" y="305" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Dễ kiểm soát</text>
+  <text x="480" y="145" fill="#1F2A37" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Ngân sách trọn đời</text>
+  <text x="480" y="200" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Tự phân phối theo</text>
+  <text x="480" y="230" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">toàn chiến dịch</text>
+  <text x="745" y="225" fill="#B45309" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Quy tắc "Mồi"</text>
+  <text x="745" y="278" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Test nhỏ trước</text>
+  <text x="745" y="308" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Hiệu quả rồi scale</text>
+  <circle cx="480" cy="390" r="52" fill="#F07F2F"/>
+  <text x="480" y="398" fill="#FFFFFF" font-size="34" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">$</text>
+  <path d="M215 500C313 555 647 555 745 500" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+</svg>

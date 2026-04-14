@@ -1,0 +1,21 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Summary And Next Step</title>
+  <desc id="desc">Tổng kết: test liên tục, không có công thức chung, bắt đầu nhỏ và kiên trì.</desc>
+  <defs>
+    <linearGradient id="bg8c" x1="70" y1="50" x2="900" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EFF9F6"/>
+      <stop offset="1" stop-color="#FFF4EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8c)"/>
+  <rect x="120" y="110" width="720" height="420" rx="28" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="480" y="180" fill="#0B5F58" font-size="42" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tổng kết tối ưu quảng cáo</text>
+  <text x="190" y="255" fill="#1F2A37" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">1.</text>
+  <text x="230" y="255" fill="#334155" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif">Quảng cáo là quá trình Test liên tục.</text>
+  <text x="190" y="320" fill="#1F2A37" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">2.</text>
+  <text x="230" y="320" fill="#334155" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif">Không có công thức đúng cho tất cả.</text>
+  <text x="190" y="385" fill="#1F2A37" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700">3.</text>
+  <text x="230" y="385" fill="#334155" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif">Chỉ có công thức hợp với sản phẩm của bạn.</text>
+  <rect x="220" y="440" width="520" height="58" rx="16" fill="#F07F2F"/>
+  <text x="480" y="478" fill="#FFFFFF" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Bắt đầu nhỏ và kiên trì</text>
+</svg>

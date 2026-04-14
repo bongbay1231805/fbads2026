@@ -1,0 +1,47 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tối ưu điểm rớt trong phễu quảng cáo</title>
+  <desc id="desc">Minh họa ba điểm nghẽn thường gặp của Facebook Ads và hướng xử lý tương ứng.</desc>
+  <defs>
+    <linearGradient id="bg8d" x1="70" y1="60" x2="900" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF6FF"/>
+      <stop offset="1" stop-color="#E6FFFB"/>
+    </linearGradient>
+    <linearGradient id="card8d" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8d)"/>
+  <text x="480" y="100" fill="#1E3A8A" font-size="40" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tối ưu theo điểm rớt trong phễu</text>
+  <text x="480" y="140" fill="#334155" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Bắt đúng bệnh để sửa đúng chỗ đang thất thoát khách</text>
+  <rect x="90" y="190" width="230" height="310" rx="24" fill="url(#card8d)" stroke="#EF4444" stroke-width="3"/>
+  <rect x="365" y="190" width="230" height="310" rx="24" fill="url(#card8d)" stroke="#F59E0B" stroke-width="3"/>
+  <rect x="640" y="190" width="230" height="310" rx="24" fill="url(#card8d)" stroke="#4F46E5" stroke-width="3"/>
+  <circle cx="205" cy="250" r="34" fill="#FEE2E2"/>
+  <circle cx="480" cy="250" r="34" fill="#FEF3C7"/>
+  <circle cx="755" cy="250" r="34" fill="#E0E7FF"/>
+  <text x="205" y="258" fill="#B91C1C" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">1</text>
+  <text x="480" y="258" fill="#B45309" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">2</text>
+  <text x="755" y="258" fill="#4338CA" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">3</text>
+  <text x="205" y="320" fill="#991B1B" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CTR thấp</text>
+  <text x="205" y="354" fill="#475569" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Khách không muốn nhấp</text>
+  <text x="205" y="410" fill="#7F1D1D" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Vấn đề</text>
+  <text x="205" y="438" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Ảnh, video hoặc hook</text>
+  <text x="205" y="464" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">chưa đủ thu hút</text>
+  <rect x="130" y="520" width="150" height="44" rx="14" fill="#EF4444"/>
+  <text x="205" y="548" fill="#FFFFFF" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Đổi creative</text>
+  <text x="480" y="320" fill="#B45309" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Không inbox</text>
+  <text x="480" y="354" fill="#475569" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Click nhiều nhưng im lặng</text>
+  <text x="480" y="410" fill="#92400E" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Vấn đề</text>
+  <text x="480" y="438" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Offer, giá hoặc landing</text>
+  <text x="480" y="464" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">chưa tạo đủ tin tưởng</text>
+  <rect x="405" y="520" width="150" height="44" rx="14" fill="#F59E0B"/>
+  <text x="480" y="548" fill="#FFFFFF" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Sửa offer</text>
+  <text x="755" y="320" fill="#4338CA" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Không chốt đơn</text>
+  <text x="755" y="354" fill="#475569" font-size="20" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Inbox có nhưng không ra tiền</text>
+  <text x="755" y="410" fill="#3730A3" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Vấn đề</text>
+  <text x="755" y="438" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Sales yếu hoặc target</text>
+  <text x="755" y="464" fill="#475569" font-size="18" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">đang kéo sai tệp</text>
+  <rect x="680" y="520" width="150" height="44" rx="14" fill="#4F46E5"/>
+  <text x="755" y="548" fill="#FFFFFF" font-size="19" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Sửa quy trình</text>
+</svg>

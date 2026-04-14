@@ -1,0 +1,28 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Comment Inbox Workflow</title>
+  <desc id="desc">Quy trình gom comment và inbox để không bỏ sót khách hàng.</desc>
+  <defs>
+    <linearGradient id="bg7a" x1="50" y1="50" x2="910" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FBF9"/>
+      <stop offset="1" stop-color="#FFF6EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg7a)"/>
+  <rect x="90" y="90" width="250" height="190" rx="22" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="355" y="90" width="250" height="190" rx="22" fill="#FFFFFF" stroke="#1F2A37" stroke-width="3"/>
+  <rect x="620" y="90" width="250" height="190" rx="22" fill="#FFFFFF" stroke="#F07F2F" stroke-width="3"/>
+  <text x="215" y="150" fill="#0B5F58" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Comment</text>
+  <text x="215" y="190" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Fanpage / Bài ads</text>
+  <text x="480" y="150" fill="#1F2A37" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Inbox</text>
+  <text x="480" y="190" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Messenger / Zalo</text>
+  <text x="745" y="150" fill="#B45309" font-size="30" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">CRM</text>
+  <text x="745" y="190" fill="#475569" font-size="22" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Pancake / Sapo</text>
+  <path d="M340 185H355" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M605 185H620" stroke="#F07F2F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M348 175L360 185L348 195" stroke="#0F766E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M613 175L625 185L613 195" stroke="#F07F2F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="120" y="340" width="720" height="220" rx="24" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="480" y="390" fill="#0B5F58" font-size="34" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Không bỏ sót khách</text>
+  <text x="480" y="435" fill="#475569" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">1 nơi quản lý • 1 người chịu trách nhiệm • phản hồi nhanh</text>
+  <text x="480" y="474" fill="#475569" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Seeding tự nhiên trước khi chạy Ads để tạo hiệu ứng đám đông</text>
+</svg>

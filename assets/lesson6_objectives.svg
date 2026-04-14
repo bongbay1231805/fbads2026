@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#fff8f1" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#451a03" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)" rx="24"/>
+
+  <!-- Thang DGM Watermark -->
+  <text x="400" y="580" font-family="sans-serif" font-size="14" fill="#fbbf24" text-anchor="middle" letter-spacing="2">THANG DIGITAL MARKETING</text>
+
+  <!-- Title -->
+  <text x="400" y="70" font-family="serif" font-weight="900" font-size="32" fill="#78350f" text-anchor="middle">Mục Tiêu Chiến Dịch Facebook</text>
+  <text x="400" y="105" font-family="sans-serif" font-weight="500" font-size="18" fill="#92400e" text-anchor="middle">Objective Selection (ODAX 2026)</text>
+
+  <!-- Grid of Objectives -->
+  <g transform="translate(60, 140)">
+    
+    <!-- Top Row -->
+    
+    <!-- 1. Awareness -->
+    <g transform="translate(0, 0)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#fef08a"/>
+      <!-- Eye Icon -->
+      <path d="M82 50 C90 38 110 38 118 50 C110 62 90 62 82 50 Z" fill="none" stroke="#ca8a04" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="100" cy="50" r="6" fill="#ca8a04"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Mức độ nhận biết</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">Awareness</text>
+    </g>
+
+    <!-- 2. Traffic -->
+    <g transform="translate(240, 0)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#e0e7ff"/>
+      <!-- Click / Cursor Icon -->
+      <path d="M94 40 L110 56 L102 58 L108 68 L102 70 L96 61 L90 66 Z" fill="none" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Lưu lượng truy cập</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">Traffic</text>
+    </g>
+
+    <!-- 3. Engagement -->
+    <g transform="translate(480, 0)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#fce7f3"/>
+      <!-- Heart / Message Icon -->
+      <path d="M90 60 C80 60 80 44 95 44 C95 40 105 40 105 44 C120 44 120 60 110 60 L100 66 Z" fill="none" stroke="#be185d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Lượt tương tác</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">Engagement / Inbox</text>
+    </g>
+
+    <!-- Bottom Row -->
+
+    <!-- 4. Leads -->
+    <g transform="translate(0, 190)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#dcfce7"/>
+      <!-- Form / Magnet Icon -->
+      <path d="M88 40v12c0 2 0 4 12 4s12 -2 12 -4v-12 M85 41h30 M85 46h30" fill="none" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Khách hàng tiềm năng</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">Leads</text>
+    </g>
+
+    <!-- 5. App Promotion -->
+    <g transform="translate(240, 190)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#f3e8ff"/>
+      <!-- Phone Icon -->
+      <rect x="90" y="38" width="20" height="30" rx="4" fill="none" stroke="#7e22ce" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="100" cy="62" r="1.5" fill="#7e22ce"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Quảng cáo ứng dụng</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">App Promotion</text>
+    </g>
+
+    <!-- 6. Sales -->
+    <g transform="translate(480, 190)">
+      <rect width="200" height="150" rx="16" fill="url(#cardBg)" filter="url(#shadow)"/>
+      <circle cx="100" cy="50" r="28" fill="#ffedd5"/>
+      <!-- Cart Icon -->
+      <path d="M84 40h6l4 14h16l2 -10h-20 M96 60 A2 2 0 1 0 96 64 A2 2 0 1 0 96 60 M110 60 A2 2 0 1 0 110 64 A2 2 0 1 0 110 60" fill="none" stroke="#c2410c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="100" y="105" font-family="sans-serif" font-weight="bold" font-size="18" fill="#451a03" text-anchor="middle">Doanh số</text>
+      <text x="100" y="125" font-family="sans-serif" font-weight="400" font-size="13" fill="#b45309" text-anchor="middle">Sales</text>
+    </g>
+  </g>
+</svg>

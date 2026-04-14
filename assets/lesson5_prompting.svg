@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Prompting With ChatGPT">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="panel2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.92"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg2)"/>
+  <circle cx="1420" cy="760" r="190" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="220" cy="120" r="150" fill="#ffffff" fill-opacity="0.1"/>
+
+  <text x="120" y="130" fill="#ffffff" font-size="62" font-family="Arial, sans-serif" font-weight="700">
+    CHATGPT PROMPTING BLUEPRINT
+  </text>
+  <text x="120" y="185" fill="#e0f2fe" font-size="32" font-family="Arial, sans-serif">
+    Write better ads with structured prompts
+  </text>
+
+  <rect x="120" y="240" rx="24" ry="24" width="1360" height="560" fill="url(#panel2)"/>
+  <rect x="170" y="300" rx="16" ry="16" width="1260" height="410" fill="#0f172a"/>
+
+  <text x="205" y="350" fill="#93c5fd" font-size="28" font-family="Courier New, monospace" font-weight="700">
+    Prompt Template:
+  </text>
+  <text x="205" y="400" fill="#dbeafe" font-size="25" font-family="Courier New, monospace">
+    "Act as a Marketing Expert. Create 3 Facebook ad copies for [Product]
+  </text>
+  <text x="205" y="442" fill="#dbeafe" font-size="25" font-family="Courier New, monospace">
+    targeting emotion [Fear/Desire/Love], include Hook, Benefits, Offer and CTA."
+  </text>
+  <text x="205" y="506" fill="#93c5fd" font-size="28" font-family="Courier New, monospace" font-weight="700">
+    Compliance Rewrite:
+  </text>
+  <text x="205" y="556" fill="#dbeafe" font-size="25" font-family="Courier New, monospace">
+    "Rewrite this copy to follow Facebook Ads policy and avoid absolute claims."
+  </text>
+  <text x="205" y="620" fill="#dbeafe" font-size="25" font-family="Courier New, monospace">
+    Output: 3 versions + 5 headlines + 3 CTA lines
+  </text>
+
+  <rect x="1200" y="730" rx="14" ry="14" width="280" height="56" fill="#0f766e"/>
+  <text x="1245" y="766" fill="#ecfeff" font-size="26" font-family="Arial, sans-serif" font-weight="700">
+    COPY PROMPT
+  </text>
+</svg>

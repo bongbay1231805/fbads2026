@@ -1,0 +1,28 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Campaign Structure</title>
+  <desc id="desc">Sơ đồ 3 cấp gồm Campaign, Ad Set và Ad.</desc>
+  <defs>
+    <linearGradient id="bg" x1="40" y1="40" x2="920" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8E8"/>
+      <stop offset="1" stop-color="#E7F7F3"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FBFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg)"/>
+  <rect x="100" y="90" width="760" height="140" rx="24" fill="url(#card)" stroke="#0F766E" stroke-width="3"/>
+  <rect x="140" y="280" width="680" height="120" rx="24" fill="url(#card)" stroke="#F07F2F" stroke-width="3"/>
+  <rect x="180" y="450" width="600" height="100" rx="20" fill="url(#card)" stroke="#1F2A37" stroke-width="3"/>
+  <path d="M480 230V274" stroke="#0F766E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M480 400V444" stroke="#F07F2F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M468 262L480 278L492 262" stroke="#0F766E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M468 432L480 448L492 432" stroke="#F07F2F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="145" fill="#0B3D3A" font-size="46" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Campaign</text>
+  <text x="480" y="190" fill="#334155" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Mục tiêu: Tin nhắn / Doanh số</text>
+  <text x="480" y="342" fill="#8A3B08" font-size="42" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Ad Set</text>
+  <text x="480" y="378" fill="#475569" font-size="26" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Đối tượng • Vị trí • Ngân sách</text>
+  <text x="480" y="512" fill="#1F2A37" font-size="38" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Ad</text>
+  <text x="480" y="540" fill="#475569" font-size="24" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Bài viết / Hình ảnh / Video hiển thị</text>
+</svg>

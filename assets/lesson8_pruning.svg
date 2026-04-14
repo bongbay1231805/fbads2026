@@ -1,0 +1,26 @@
+<svg width="960" height="640" viewBox="0 0 960 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tư duy tỉa cây tối ưu quảng cáo</title>
+  <desc id="desc">Tư duy tỉa cây: tắt quảng cáo đắt, giữ quảng cáo rẻ, thay nội dung dặt dẹo.</desc>
+  <defs>
+    <linearGradient id="bg8b" x1="80" y1="70" x2="900" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8ED"/>
+      <stop offset="1" stop-color="#EEF8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" rx="30" fill="url(#bg8b)"/>
+  <path d="M470 520C470 390 470 260 470 130" stroke="#8B5A2B" stroke-width="20" stroke-linecap="round"/>
+  <path d="M470 300C395 235 315 210 220 210" stroke="#8B5A2B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 260C545 210 635 185 740 185" stroke="#8B5A2B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 360C555 330 655 335 760 380" stroke="#8B5A2B" stroke-width="12" stroke-linecap="round"/>
+  <rect x="105" y="165" width="220" height="90" rx="16" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <text x="215" y="203" fill="#B91C1C" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Quảng cáo ĐẮT</text>
+  <text x="215" y="233" fill="#475569" font-size="21" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Tắt ngay</text>
+  <rect x="630" y="140" width="220" height="90" rx="16" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <text x="740" y="178" fill="#0B5F58" font-size="28" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Quảng cáo RẺ</text>
+  <text x="740" y="208" fill="#475569" font-size="21" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Giữ / +10-20%</text>
+  <rect x="650" y="335" width="220" height="90" rx="16" fill="#FFFFFF" stroke="#F59E0B" stroke-width="3"/>
+  <text x="760" y="373" fill="#B45309" font-size="26" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Dặt dẹo</text>
+  <text x="760" y="403" fill="#475569" font-size="21" font-family="'Be Vietnam Pro', Arial, sans-serif" text-anchor="middle">Đổi ảnh / tiêu đề</text>
+  <rect x="180" y="538" width="600" height="60" rx="16" fill="#1F2A37"/>
+  <text x="480" y="576" fill="#FFFFFF" font-size="23" font-family="'Be Vietnam Pro', Arial, sans-serif" font-weight="700" text-anchor="middle">Tối ưu theo dữ liệu, không theo cảm tính</text>
+</svg>
