@@ -43,7 +43,7 @@ const lessonVisibilityConfig = {
         message: "Vui lòng chờ video mới xuất bản để xem bài học này.",
     },
     "lesson8.html": {
-        locked: true,
+        locked: false,
         title: "Bài học đang chờ mở",
         message: "Vui lòng chờ video mới xuất bản để xem bài học này.",
     },
